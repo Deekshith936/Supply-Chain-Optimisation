@@ -1,0 +1,11 @@
+Item_ID,Current_Stock,Storage_Cost_Per_Unit,Stockout_Penalty
+ITEM_A,100,2.0,50.0
+ITEM_B,200,1.5,40.0
+ITEM_C,150,2.5,60.0
+ITEM_D,80,3.0,45.0
+ITEM_E,120,1.8,55.0
+ITEM_F,90,2.2,35.0
+ITEM_G,300,1.0,70.0
+ITEM_H,50,4.0,80.0
+ITEM_I,175,1.2,30.0
+ITEM_J,60,3.5,65.0
